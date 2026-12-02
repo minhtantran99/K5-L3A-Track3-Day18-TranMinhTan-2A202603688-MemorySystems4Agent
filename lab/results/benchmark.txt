@@ -1,0 +1,12 @@
+﻿=== Standard Benchmark (conversations.json) ===
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                3302 |                     14847 |                      0 |                  1 |                       0 |             0 |
+| Advanced |                3394 |                     24038 |                      1 |                  5 |                     454 |             0 |
+
+=== Long-Context Stress Benchmark (advanced_long_context.json) ===
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2670 |                     22282 |                      0 |                  1 |                       0 |             0 |
+| Advanced |                2859 |                      9375 |                      1 |                  5 |                     342 |            16 |
+
